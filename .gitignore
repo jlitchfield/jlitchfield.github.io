@@ -1,11 +1,17 @@
-*.xml
+# Jekyll build output and caches #
+##################################
 _site/
-.sass-cache/
 *-cache/
 .jekyll-metadata
-.DS_Store
-.README.md.icloud
-feed.xml
+
+# Bundler-installed gems (see .bundle/config) #
+###############################################
+vendor/
+
+# iCloud placeholder files #
+############################
+.*.icloud
+
 # OS generated files #
 ######################
 .DS_Store
@@ -26,5 +32,3 @@ Icon
 Network Trash Folder
 Temporary Items
 .apdisk
-
-vendor/
